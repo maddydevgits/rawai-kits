@@ -1,0 +1,39 @@
+Required Libraries for ESP32 Motor Control Project
+==================================================
+
+Install these libraries in Arduino IDE:
+
+1. MFRC522 Library
+   - Library Manager: Search "MFRC522" by Miguel Balboa
+   - Or download from: https://github.com/miguelbalboa/MFRC522
+   - Used for: RFID card reading and authentication
+
+2. ESP32 BluetoothSerial Library
+   - Built-in with ESP32 Arduino Core
+   - No additional installation required
+   - Used for: Bluetooth communication with mobile devices
+
+3. SPI Library
+   - Built-in Arduino library
+   - No additional installation required
+   - Used for: Communication with RFID module
+
+Installation Instructions:
+=========================
+
+1. Open Arduino IDE
+2. Go to Tools -> Manage Libraries
+3. Search for "MFRC522" and install the library by Miguel Balboa
+4. ESP32 Arduino Core should already be installed if you're using ESP32
+5. If not, install ESP32 board support:
+   - File -> Preferences
+   - Add this URL to Additional Board Manager URLs:
+     https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+   - Tools -> Board -> Boards Manager
+   - Search "ESP32" and install "ESP32 by Espressif Systems"
+
+Board Selection:
+===============
+- Select Board: ESP32 Dev Module
+- Select Port: Your ESP32's COM port
+- Upload Speed: 115200
